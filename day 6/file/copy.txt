@@ -1,0 +1,2 @@
+Hello, this is a dummy file.
+This is for testing copy.
