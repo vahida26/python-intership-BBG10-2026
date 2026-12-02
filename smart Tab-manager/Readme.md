@@ -1,6 +1,6 @@
                                                                                     Smart Tab Manager
                                                                                     
-Student and project
+**Student and project**
 Student: Khokhar VahidaBen Gulammahammad
 Enrollment id: 2404350138
 Project type: Chrome extension
