@@ -33,5 +33,7 @@ Save a session as Favorite, so it always stays on top.
 Close all duplicates at once, but show Undo button for 5 seconds.
 Download saved session as a file, and import it later on another computer.
 
+refrences:-
+
 
 
