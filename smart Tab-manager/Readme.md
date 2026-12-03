@@ -22,19 +22,16 @@ Technology stack and libraries
 
 Other features:-
 
--Search any open tab by title or website name.
--Add Light / Dark mode button in popup.
--Add a small note with session.
--Put unused tabs to sleep to save memory and battery.
--One-click Pin / Unpin any tab.
--Close all other tabs and keep only the current tab.
--Set timer to auto-close a tab after some time.
--Save a session as Favorite, so it always stays on top.
+- Search any open tab by title or website name.
+- Add Light / Dark mode button in popup.
+- Add a small note with session.
+- Put unused tabs to sleep to save memory and battery.
+- One-click Pin / Unpin any tab.
+- Close all other tabs and keep only the current tab.
+- Set timer to auto-close a tab after some time.
+- Save a session as Favorite, so it always stays on top.
 - Close all duplicates at once, but show Undo button for 5 seconds.
--Download saved session as a file, and import it later on another computer.
-
-Refrence:-
-
+- Download saved session as a file, and import it later on another computer.
 
 References
 
