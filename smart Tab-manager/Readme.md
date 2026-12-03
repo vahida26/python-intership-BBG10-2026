@@ -35,11 +35,11 @@ Other features:-
 
 References
 
-- [1] Google, “Chrome Extensions - Manifest V3,” https://developer.chrome.com/docs/extensions/mv3/getstarted/
-- [2] Google, “chrome.tabs API,” https://developer.chrome.com/docs/extensions/reference/api/tabs
-- [3] Google, “chrome.tabGroups API,” https://developer.chrome.com/docs/extensions/reference/api/tabGroups
-- [4] Google, “chrome.storage API,” https://developer.chrome.com/docs/extensions/reference/api/storage
-- [5] Mozilla, “MDN Web Docs - JavaScript,” https://developer.mozilla.org/en-US/docs/Web/JavaScript
-- [6] Pallets, “Flask Documentation,” https://flask.palletsprojects.com/
+- [1] Google, "Chrome Extensions - Manifest V3," https://developer.chrome.com/docs/extensions/mv3/getstarted/
+- [2] YouTube, "Chrome Extension Manifest V3 Tutorial - Tabs API," https://www.youtube.com/results?search_query=Chrome+extension+Manifest+V3+tutorial+tabs+API
+- [3] Google, "chrome.tabs API," https://developer.chrome.com/docs/extensions/reference/api/tabs
+- [4] YouTube, "Build Tab Manager Chrome Extension - JavaScript," https://www.youtube.com/results?search_query=Build+tab+manager+chrome+extension+javascript
+- [5] Google, "chrome.tabGroups API," https://developer.chrome.com/docs/extensions/reference/api/tabGroups
+
 
 
