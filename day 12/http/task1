@@ -1,0 +1,10 @@
+1. Difference between Client and Server?
+Ans:
+    Client is the one who asks for something, 
+    like your browser or mobile app. Server is the one who gives it,
+     like Google's computer where website data is stored. 
+    Example: You search on Google (Client asks) -> Google Server gives result.
+
+2.What does an HTTP GET request do?
+Ans:
+    GET request means "just give me data, I don't want to change anything". When you open a website, your browser sends a GET request to get the page, photo, or data. It only reads data, it does not create, update or delete anything.
