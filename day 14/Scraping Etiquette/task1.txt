@@ -1,0 +1,16 @@
+1. What is the purpose of robots.txt?
+Ans:
+    robots.txt is the rule-book of a website. The 
+    website owner writes in it which pages are 
+    allowed to be scraped and which are not. We 
+    should check it before scraping, 
+    just like taking permission before entering 
+    someone's house.
+
+2.Why should we use time.sleep()?
+Ans:
+    If we send 100 requests at once in a loop, 
+    the server will think it is an attack and will 
+    block our IP. So we keep a gap of 2 seconds between 
+    each request, like a human slowly opening pages. 
+    This is called polite scraping.
