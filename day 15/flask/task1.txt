@@ -1,0 +1,15 @@
+1. What does a web server do?
+Ans:
+    A web server is like a waiter in a restaurant. 
+    When browser (customer) asks for a page, 
+    the server finds that page and gives it back. 
+    For example, when we type google.com, the 
+    server sends Google's homepage to us.
+
+2. What is purpose of @app.route("/") in Flask ?
+Ans:
+    @app.route("/") tells Flask which function to 
+    run when user visits a particular URL. 
+    / means Home Page. So when user opens 
+    127.0.0.1:5000/, Flask runs the function 
+    written below @app.route("/").
