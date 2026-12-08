@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <!-- Main Title -->
+  <h2>Smart Tab Manager</h2>
+
+  <!-- Top 4 Buttons - 2x2 Grid, All Blue -->
+  <div class="top-grid"></div>
+    <div><button id="showBtn">Show Tab</button></div>
+    <div><button id="groupBtn">Group Tabs</button></div>
+    <div><button id="dupBtn">Find Tabs</button></div>
+    <div><button id="closeBtn">Close Tab</button></div>
+  
+
+  <!-- Duplicate Result -->
+  <div id="result"></div>
+
+  <!-- Open Tabs -->
+  <h3>Open Tabs</h3>
+  <div id="tabList"></div>
+
+  <!-- Grouped Result -->
+  <h3>Grouped Tabs</h3>
+  <div id="groupList"></div>
+
+  <!-- Saved Sessions -->
+  <h3>Saved Sessions</h3>
+  <div id="sessions"></div>
+
+  <!-- Restore Preview -->
+  <h3>Restore Preview</h3>
+  <div id="restoreBox"></div>
+  <button id="restoreSelectedBtn">Restore Selected</button>
+
+  <hr>
+
+  <!-- Save Session - Bottom -->
+  <h3>Save Session</h3>
+  <input id="sessionName" placeholder="Session Name - e.g. Work,study,personal">
+  <button id="saveBtn">Save Session</button>
+
+  <script src="popup.js"></script>
+</body>
+</html>

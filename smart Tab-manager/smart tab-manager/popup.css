@@ -1,0 +1,85 @@
+body {
+  width: 420px;
+  padding: 15px;
+  font-family: Arial, sans-serif;
+  background: white;
+}
+
+h2 {
+  background: #1a73e8;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  border-radius: 8px;
+  margin: 0;
+}
+
+h3 { margin-top: 15px; }
+
+/* 2x2 Grid */
+.top-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.top-grid button {
+  margin: 0;
+  padding: 12px;
+  font-size: 14px;
+}
+
+/* ALL BUTTONS BLUE */
+button {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 8px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  background: #1a73e8;
+}
+
+button:hover { background: #1557b0; }
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.row {
+  background: #f2f2f2;
+  padding: 8px;
+  margin-bottom: 5px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.session-row {
+  background: #e8f0fe;
+  padding: 8px;
+  margin-bottom: 5px;
+  border-radius: 6px;
+}
+
+.small-btn {
+  width: 70px;
+  padding: 5px;
+  margin-left: 5px;
+  background: #1a73e8;
+}
+
+#result {
+  background: #fff3e0;
+  padding: 8px;
+  border-radius: 6px;
+  display: none;
+}
+#result.show { display: block; }

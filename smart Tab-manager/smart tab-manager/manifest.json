@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Smart Tab Manager",
+  "version": "1.0",
+  "description": "Group tabs, find duplicates, save and restore sessions",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Smart Tab Manager"
+  },
+  "permissions": ["tabs", "tabGroups","showtab", "storage"],
+  "host_permissions": ["<all_urls>"]
+}
